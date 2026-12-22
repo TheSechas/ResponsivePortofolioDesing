@@ -1,293 +1,110 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.min.css">
-    <link rel="stylesheet" href="style.css">
-    <title>Personal Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sergio González García · Administrador de Sistemas Junior</title>
+  <meta name="description" content="Portfolio de Sergio González García: Windows, Linux, AWS y automatización.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <nav class="wrap">
+    <a class="brand" href="#inicio">sergio@portfolio<span>:~$</span></a>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#stack">Habilidades</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
 
-    <nav>
-        <div class="nav-logo">
-            <a href="#">
-                <img src="IMG/logo.png">
-            </a>
+  <main class="wrap">
+    <header id="inicio">
+      <div>
+        <p class="mono accent">$ whoami</p>
+        <h1>Sergio González García</h1>
+        <p class="role">Administrador de Sistemas Junior · A Coruña</p>
+        <p class="lead">Técnico superior en ASIR, actualmente con beca de IT en Prosegur: soporte a usuarios, equipos Windows 11, Intune y Azure. Con conocimientos básicos de desarrollo web.</p>
+        <div class="actions">
+          <a class="btn primary" href="CV/CVSergioGonzálezGarcía.pdf" target="_blank" rel="noopener">Descargar CV</a>
+          <a class="btn" href="mailto:sergiogg20012003@gmail.com">Escríbeme</a>
+          <a class="btn" href="https://github.com/TheSechas" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/sergio-gonz%C3%A1lez-garc%C3%ADa-56796523a" target="_blank" rel="noopener">LinkedIn</a>
         </div>
-
-        <ul class="nav-links">
-            <li class="link"><a href="#">Inicio</a></li>
-            <li id="link1" class="link"><a href="#">Habilidades</a></li>
-            <li id="link2" class="link"><a href="#">Proyectos</a></li>
-            <li id="link3" class="link"><a href="#">Info</a></li>
-        </ul>
-        <a href="CV/CVSergioGonzálezGarcía.pdf" target="_blank" class="btn"><i class="ri-file-pdf-2-line"></i></a>
-    </nav>
-
-    <header class="container">
-        <div class="content">
-            <span class="blur"></span>
-            <span class="blur"></span>
-            <h4>SERGIO GONZÁLEZ GARCÍA</h4>
-            <H1>Hola, Soy <span>Sergio</span>, Administrador de Sistemas Junior</H1>
-            <p>
-                Experiencia práctica con Windows y Linux, monitorización,
-                resolución de incidencias y conocimientos básicos de redes,
-                junto a automatización básica con PowerShell y Bash.
-
-            <br><br>
-                Actualmente en formación autodidacta en AWS, Docker y DevOps,
-                con proyectos propios enfocados a administración de sistemas.
-            </p>
-            <button class="btn"><i class="ri-mail-line"></i><a href="mailto:sergiogg20012003@gmail.com" id="email">sergiogg20012003@gmail.com</a></button>
-            <button class="btn" id="copyBtn"><i class="ri-file-copy-line"></i></button>
-            <div class="socials">
-                <a href="https://www.linkedin.com/in/sergio-gonzález-garcía-56796523a" target="_blank"><i class="ri-linkedin-box-fill"></i></a>
-                <a href="https://github.com/TheSechas" target="_blank"><i class="ri-github-fill"></i></a>
-            </div>
-        </div>
-        <div class="image">
-            <img src="IMG/header.png">
-        </div>
+      </div>
+      <img class="photo" src="IMG/header.png" alt="Foto de Sergio González García">
     </header>
 
-    <section class="container">
-        <h2 class="header">Mis Habilidades</h2>
-        <h3 class="sub-header">Sistemas y Cloud</h3>
-        <div class="features">
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+      <article class="featured">
+        <p class="tag">Trabajo fin de ciclo ASIR</p>
+        <h3>Monitorización en AWS con alertas</h3>
+        <p>Una instancia EC2 con Linux envía métricas de CPU, memoria y disco mediante el agente de CloudWatch. Las alarmas avisan por correo y Telegram.</p>
+        <ol class="flow" aria-label="Flujo de una alerta">
+          <li>EC2 + agente</li><li>CloudWatch</li><li>SNS</li><li>Lambda</li><li>Telegram</li>
+        </ol>
+        <p class="note">SNS envía además el aviso por correo.</p>
+        <a href="https://github.com/TheSechas/TFC" target="_blank" rel="noopener">Ver repositorio →</a>
+      </article>
 
-    <div class="card">
-        <span><i class="ri-microsoft-fill"></i></span>
-        <h4>Windows</h4>
-        <p>Nivel: Intermedio</p>
-    </div>
+      
 
-    <div class="card">
-        <span><i class="ri-ubuntu-fill"></i></span>
-        <h4>Linux</h4>
-        <p>Nivel: Intermedio</p>
-    </div>
-
-    <div class="card">
-        <span><i class="ri-cloud-fill"></i></span>
-        <h4>AWS</h4>
-        <p>Nivel: Básico</p>
-    </div>
-
-    <div class="card">
-        <span><i class="ri-database-2-line"></i></span>
-        <h4>Docker</h4>
-        <p>Nivel: Básico</p>
-    </div>
-
-    <div class="card">
-        <span><i class="ri-server-line"></i></span>
-        <h4>Podman</h4>
-        <p>Nivel: Básico</p>
-    </div>
-
-    <div class="card">
-        <span><i class="ri-computer-line"></i></span>
-        <h4>VirtualBox</h4>
-        <p>Nivel: Intermedio</p>
-    </div>
-
-    <div class="card">
-        <span><i class="ri-router-line"></i></span>
-        <h4>Redes TCP/IP</h4>
-        <p>Nivel: Básico</p>
-    </div>
-
-</div>
-        <h3 class="sub-header">Lenguajes y Scripting</h3>
-        <div class="features">
-
-    <div class="card">
-        <span><i class="ri-html5-fill"></i></span>
-        <h4>HTML</h4>
-        <p>Nivel: Intermedio</p>
-    </div>
-
-    <div class="card">
-        <span><i class="ri-css3-fill"></i></span>
-        <h4>CSS</h4>
-        <p>Nivel: Intermedio</p>
-    </div>
-
-    <div class="card">
-        <span><img src="SVG/sql.svg" class="icon"></span>
-        <h4>SQL (MySQL)</h4>
-        <p>Nivel: Intermedio</p>
-    </div>
-
-    <div class="card">
-        <span><i class="ri-terminal-box-line"></i></span>
-        <h4>PowerShell</h4>
-        <p>Nivel: Básico</p>
-    </div>
-
-    <div class="card">
-        <span><i class="ri-terminal-box-line"></i></span>
-        <h4>Bash</h4>
-        <p>Nivel: Básico</p>
-    </div>
-
-    <div class="card">
-        <span><i class="ri-javascript-fill"></i></span>
-        <h4>JavaScript</h4>
-        <p>Nivel: Básico</p>
-    </div>
-
-    <div class="card">
-        <span><img src="SVG/python.svg" class="icon"></span>
-        <h4>Python</h4>
-        <p>Nivel: Básico</p>
-    </div>
-
-    <div class="card">
-        <span><img src="SVG/java.svg" class="icon"></span>
-        <h4>Java</h4>
-        <p>Nivel: Básico</p>
-    </div>
-
-</div>
-        
+<article>
+        <p class="tag">HTML · CSS · JavaScript</p>
+        <h3>Este portfolio</h3>
+        <p>Web estática y adaptable a móvil, publicada con GitHub Pages.</p>
+        <a href="https://github.com/TheSechas/ResponsivePortofolioDesing" target="_blank" rel="noopener">Ver repositorio →</a>
+      </article>
     </section>
 
-    <section class="container">
-        <h2 class="header">MIS PROYECTOS</h2>
-        <p class="sub-header">
-            Proyectos que hice por mi cuenta o en clase.
-        </p>
-        <div class="pricing">
-            <div class="card">
-                <div class="content">
-                   <h3>TFC de ASIR – Monitorización en AWS</h3>
-                    <p>
-                        <i class="ri-arrow-right-line"></i>
-                        Monitorización de un servidor en AWS con alertas automatizadas por Telegram y correo electrónico.
-                    </p>
-                    <p>
-                        <i class="ri-arrow-right-line"></i>
-                       Proyecto enfocado a administración de sistemas y supervisión de servicios.
-                    </p>
-
-                </div>
-                <a href="https://github.com/TheSechas/TFC" target="_blank"><button class="btn">Ver Más <i class="ri-links-line"></i></button></a>
-            </div>
-            <div class="card">
-                <div class="content">
-                    <h3>Scripts PowerShell</h3>
-                    <p>
-                        <i class="ri-arrow-right-line"></i>
-                        Crear Dominio en una maquina (DC01) y unirse al segundo dominio en la segunda máquina (DC02).
-                    </p>
-                    <p>
-                        <i class="ri-arrow-right-line"></i>
-                        Administración de Active Directory: creación de dominios, unidades organizativas,
-                        grupos y usuarios a partir de CSV.
-                    </p>
-                    <p>
-                        <i class="ri-arrow-right-line"></i>
-                        Configuración básica de relaciones de confianza entre dominios.
-                    </p>
-
-                </div>
-                <a href="https://github.com/TheSechas/Scripts" target="_blank"><button class="btn">Ver Más <i class="ri-links-line"></i></button></a>
-            </div>
-             <div class="card">
-                <div class="content">
-                    <h3>Scripts Optimizacion Windows</h3>
-                    <p>
-                        <i class="ri-arrow-right-line"></i>
-                        Scripts de optimización de Windows 10 y 11 para mejorar el rendimiento del sistema.
-                    </p>
-                </div>
-                <a href="https://github.com/TheSechas/ScriptsOptimizacionWin" target="_blank"><button class="btn">Ver Más <i class="ri-links-line"></i></button></a>
-            </div>
-            <div class="card">
-                <div class="content">
-                    <h3>WEB GameStore para IAW (ASIR)</h3>
-                    <p>
-                        <i class="ri-arrow-right-line"></i>
-                        Una web para una tienda de videojuegos ficticia, usada como trabajo fin de curso de una asignatura llamada IAW.
-                    </p>
-                </div>
-                <a href="https://github.com/TheSechas/GameStore" target="_blank"><button class="btn">Ver Más <i class="ri-links-line"></i></button></a>
-            </div>
-            <div class="card">
-                <div class="content">
-                    <h3>Weather App</h3>
-                    <p>
-                        <i class="ri-arrow-right-line"></i>
-                        Una web que indica el tiempo dependiendo del país o ciudad que le indiques.
-                    </p>
-                    <p>
-                        <img src="IMG/weather.png" alt="login">
-                    </p>
-                </div>
-                <a href="https://github.com/TheSechas/Weather-App" target="_blank"><button class="btn">Ver Más <i class="ri-links-line"></i></button></a>
-            </div>
-            <div class="card">
-                <div class="content">
-                    <h3>Login Page</h3>
-                    <p>
-                        <i class="ri-arrow-right-line"></i>
-                        Menú de Inicio Sesión o Crear Cuenta de una web.
-                    </p>
-                    <p>
-                        <img src="IMG/login.png" alt="weather">
-                    </p>
-                </div>
-                <a href="https://github.com/TheSechas/LoginPage" target="_blank"><button class="btn">Ver Más <i class="ri-links-line"></i></button></a>
-            </div>
-        </div>
+    <section id="experiencia">
+      <h2>Experiencia</h2>
+      <ul class="timeline">
+        <li><time>jun 2026 – jun 2027</time><div><h3>Técnico Microinformático de Soporte (beca) · Prosegur</h3><ul class="tasks">
+          <li>Soporte presencial y remoto (Teams, Asistencia Rápida) y gestión de tickets.</li>
+          <li>Preparación y configuración de equipos con Windows 11 e imagen corporativa.</li>
+          <li>Gestión de dispositivos en Azure e Intune y migración de equipos on-premise a Intune.</li>
+          <li>Diagnóstico y resolución de incidencias de hardware y software.</li></ul></div></li>
+        <li><time>abr – jun 2025</time><div><h3>Prácticas de ASIR en SAP · Minsait (Indra)</h3><p>Formación en SAP con documentación oficial en inglés, resumida y traducida al español, y práctica en un entorno de pruebas.</p></div></li>
+        <li><time>abr – jun 2022</time><div><h3>Prácticas de SMR, Técnico Microinformático · Cyma</h3><p>Montaje, limpieza y preparación de equipos, en el taller y en empresas. Instalación de Windows y mantenimiento de hardware y software.</p></div></li>
+      </ul>
+      <h2 class="gap">Formación</h2>
+      <ul class="timeline">
+        <li><time>2023 – 2025</time><div><h3>Grado Superior ASIR · Liceo La Paz</h3><p>Nota media: 7,31.</p></div></li>
+        <li><time>2022 – 2023</time><div><h3>Grado Superior DAW · Liceo La Paz</h3><p>Primer curso, sin terminar.</p></div></li>
+        <li><time>2020 – 2022</time><div><h3>Grado Medio SMR · Liceo La Paz</h3></div></li>
+        <li><time>2026</time><div><h3>Ciberseguridad para usuarios</h3><p>Completado con certificado, dentro de las prácticas.</p></div></li>
+        <li><time>En curso</time><div><h3>Sistemas operativos informáticos actuales</h3><p>Certificado previsto en junio de 2027.</p></div></li>
+      </ul>
     </section>
 
-    <footer class="container">
-        <span class="blur"></span>
-        <span class="blur"></span>
-        <div class="column">
-            <div class="logo">
-                <img src="IMG/logo.png">
-            </div>
-            <button class="btn"><i class="ri-mail-line"></i><a href="mailto:sergiogg20012003@gmail.com">sergiogg20012003@gmail.com</a></button>
-            <div class="socials">
-                <a href="https://www.linkedin.com/in/sergio-gonzález-garcía-56796523a" target="_blank"><i class="ri-linkedin-box-fill"></i></a>
-                <a href="https://github.com/TheSechas" target="_blank"><i class="ri-github-fill"></i></a>
-                <a href="CV/CVSergioGonzálezGarcía.pdf" target="_blank"><i class="ri-file-pdf-2-line"></i></a>
-            </div>
-        </div>
-        <div class="column">
-            <h4>Ciclo Medio Sistemas Microinformático y redes</h4>
-            <a href="https://www.liceolapaz.com/" target="_blank">Liceo La Paz</a>
-            <p>2020-2022</p>
-            <p><strong>Nota media:</strong> 5,9 </p>
-        </div>
-        
-        <div class="column">
-            <h4>Ciclo Superior Desarrollo de Aplicaciones Web (DAW)</h4>
-            <a href="https://www.liceolapaz.com/" target="_blank">Liceo La Paz</a>
-            <p>2022-2023</p>
-            <p><strong>Estado:</strong> Primer curso cursado</p>
-        </div>
-        
-        <div class="column">
-            <h4>Ciclo Superior Administrador de Sistemas informáticos en red</h4>
-            <a href="https://www.liceolapaz.com/" target="_blank">Liceo La Paz</a>
-            <p>2023-2025</p>
-            <p><strong>Nota media:</strong> 7,31 </p>
-        </div>
-        
-    </footer>
+    <section id="stack">
+      <h2>Habilidades</h2>
+      <dl>
+        <dt>Sistemas y gestión</dt>
+        <dd><ul class="chips"><li>Windows 11 / Server</li><li>Linux (Ubuntu, Arch)</li><li>Microsoft Intune</li><li>Azure</li><li>Helix</li></ul></dd>
+        <dt>Conocimientos básicos</dt>
+        <dd><ul class="chips"><li>PowerShell</li><li>Bash</li><li>AWS</li><li>Docker / Podman</li><li>VirtualBox</li><li>Active Directory</li><li>Redes TCP/IP</li><li>HTML, CSS, JavaScript</li><li>SQL</li></ul></dd>
+        <dt>Idiomas</dt>
+        <dd><ul class="chips"><li>Español (nativo)</li><li>Gallego (nativo)</li><li>Inglés (B1, autoevaluado)</li></ul></dd>
+      </dl>
+    </section>
 
-    <div class="copyright">
-        Copyright © 2024 Sergio González García. Todos los derechos reservados.
-    </div>
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>Busco un puesto de sistemas donde seguir creciendo.</p>
+      <div class="actions">
+        <a class="btn primary" id="email" href="mailto:sergiogg20012003@gmail.com">sergiogg20012003@gmail.com</a>
+        <button class="btn" id="copyBtn" type="button">Copiar email</button>
+      </div>
+    </section>
+  </main>
 
-    <script src="script.js"></script>
+  <footer class="wrap">© 2027 Sergio González García</footer>
+  <script src="script.js"></script>
 </body>
 </html>
