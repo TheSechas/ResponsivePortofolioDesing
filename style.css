@@ -50,3 +50,8 @@ header{display:grid;grid-template-columns:1fr 220px;gap:32px;align-items:center}
 .timeline .tasks li{display:list-item;padding:0;border:0}
 h2.gap{margin-top:40px}
 @media (max-width:640px){header{grid-template-columns:1fr}.photo{width:150px;order:-1}.timeline li{grid-template-columns:1fr;gap:4px}}
+
+figure{margin-block:16px}
+figure a{display:inline-block;max-width:100%}
+figure img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+figcaption{margin-top:6px;color:var(--muted);font-size:.85rem}
